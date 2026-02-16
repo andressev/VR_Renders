@@ -1,2 +1,2 @@
 # VR_Renders
-Interactive Renders of Architectural Projects
+Interactive VR Experiences of Architectural Projects
